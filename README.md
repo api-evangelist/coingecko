@@ -72,30 +72,38 @@ CoinGecko is a cryptocurrency data aggregator providing market data, analytics, 
 
 Everything profiled for CoinGecko is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/coingecko/](https://apis.io/providers/coingecko/)** — or go straight to one of the APIs or properties below.
 
-### APIs (22)
+### APIs (30)
 
-- [CoinGecko Asset Platforms API](https://apis.io/apis/coingecko/coingecko-asset-platforms-api/) — List all asset platforms (blockchains) supported by CoinGecko.
 - [CoinGecko Categories API](https://apis.io/apis/coingecko/coingecko-categories-api/) — List cryptocurrency categories and their market data.
-- [CoinGecko Coins API](https://apis.io/apis/coingecko/coingecko-coins-api/) — Comprehensive coin data including current prices, market data, historical data, tickers, and OHLCV charts.
 - [CoinGecko Companies API](https://apis.io/apis/coingecko/coingecko-companies-api/) — Public company cryptocurrency holdings data.
 - [CoinGecko Contract API](https://apis.io/apis/coingecko/coingecko-contract-api/) — Query coin data by contract address on a specific asset platform.
-- [CoinGecko Derivatives API](https://apis.io/apis/coingecko/coingecko-derivatives-api/) — Derivatives market data including tickers and exchange information.
 - [CoinGecko DEXes API](https://apis.io/apis/coingecko/coingecko-dexes-api/) — List decentralized exchanges on specific networks.
-- [CoinGecko Exchange Rates API](https://apis.io/apis/coingecko/coingecko-exchange-rates-api/) — BTC exchange rates against other currencies.
-- [CoinGecko Exchanges API](https://apis.io/apis/coingecko/coingecko-exchanges-api/) — Exchange data including volumes, tickers, and status updates.
-- [CoinGecko Global API](https://apis.io/apis/coingecko/coingecko-global-api/) — Global cryptocurrency and DeFi market data.
 - [CoinGecko Networks API](https://apis.io/apis/coingecko/coingecko-networks-api/) — List and query supported blockchain networks.
 - [CoinGecko OHLCV API](https://apis.io/apis/coingecko/coingecko-ohlcv-api/) — Open, High, Low, Close, Volume candlestick chart data for liquidity pools.
-- [CoinGecko Ping API](https://apis.io/apis/coingecko/coingecko-ping-api/) — Check API server status
 - [CoinGecko Pools API](https://apis.io/apis/coingecko/coingecko-pools-api/) — Query liquidity pool data including specific pools, top pools, new pools, and multi-pool lookups.
-- [CoinGecko Search API](https://apis.io/apis/coingecko/coingecko-search-api/) — Search for coins, exchanges, and categories.
-- [CoinGecko Simple API](https://apis.io/apis/coingecko/coingecko-simple-api/) — Simple price and token price lookups without the overhead of full coin data responses.
 - [CoinGecko Token Lists API](https://apis.io/apis/coingecko/coingecko-token-lists-api/) — Token list endpoints for paid plan subscribers providing standardized token lists by asset platform.
 - [CoinGecko Tokens API](https://apis.io/apis/coingecko/coingecko-tokens-api/) — Query token data by contract address including price, volume, top pools, and token information.
 - [CoinGecko Trades API](https://apis.io/apis/coingecko/coingecko-trades-api/) — Recent trade data for specific liquidity pools.
 - [CoinGecko Trending API](https://apis.io/apis/coingecko/coingecko-trending-api/) — Trending coins, NFTs, and categories on CoinGecko.
 - [CoinGecko Trending Pools API](https://apis.io/apis/coingecko/coingecko-trending-pools-api/) — Discover trending liquidity pools across networks based on web visits and onchain activity.
-- [CoinGecko NF Ts API](https://apis.io/apis/coingecko/coingecko-nfts-api/) — NFT collection data including floor prices and market information.
+- [CoinGecko Entities API](https://apis.io/apis/coingecko/coingecko-entities-api/) — The Entities API from CoinGecko — 1 operation(s) for entities.
+- [CoinGecko Insights API](https://apis.io/apis/coingecko/coingecko-insights-api/) — The Insights API from CoinGecko — 1 operation(s) for insights.
+- [CoinGecko Key API](https://apis.io/apis/coingecko/coingecko-key-api/) — The Key API from CoinGecko — 1 operation(s) for key.
+- [CoinGecko News API](https://apis.io/apis/coingecko/coingecko-news-api/) — The News API from CoinGecko — 1 operation(s) for news.
+- [CoinGecko Public Treasury API](https://apis.io/apis/coingecko/coingecko-public-treasury-api/) — The Public Treasury API from CoinGecko — 4 operation(s) for public treasury.
+- [CoinGecko Rwas API](https://apis.io/apis/coingecko/coingecko-rwas-api/) — The Rwas API from CoinGecko — 7 operation(s) for rwas.
+- [CoinGecko X402 API](https://apis.io/apis/coingecko/coingecko-x402-api/) — The X402 API from CoinGecko, for x402.
+- [CoinGecko Asset Platforms API](https://apis.io/apis/coingecko/coingecko-asset-platforms-api/) — List all asset platforms (blockchains) supported by CoinGecko.
+- [CoinGecko Coins API](https://apis.io/apis/coingecko/coingecko-coins-api/) — Comprehensive coin data including current prices, market data, historical data, tickers, and OHLCV charts.
+- [CoinGecko Derivatives API](https://apis.io/apis/coingecko/coingecko-derivatives-api/) — Derivatives market data including tickers and exchange information.
+- [CoinGecko Exchange Rates API](https://apis.io/apis/coingecko/coingecko-exchange-rates-api/) — BTC exchange rates against other currencies.
+- [CoinGecko Exchanges API](https://apis.io/apis/coingecko/coingecko-exchanges-api/) — Exchange data including volumes, tickers, and status updates.
+- [CoinGecko Global API](https://apis.io/apis/coingecko/coingecko-global-api/) — Global cryptocurrency and DeFi market data.
+- [CoinGecko NFTs API](https://apis.io/apis/coingecko/coingecko-nfts-api/) — NFT collection data including floor prices and market information.
+- [CoinGecko On Chain API](https://apis.io/apis/coingecko/coingecko-on-chain-api/) — The On Chain API from CoinGecko, for on chain.
+- [CoinGecko Ping API](https://apis.io/apis/coingecko/coingecko-ping-api/) — Check API server status
+- [CoinGecko Search API](https://apis.io/apis/coingecko/coingecko-search-api/) — Search for coins, exchanges, and categories.
+- [CoinGecko Simple API](https://apis.io/apis/coingecko/coingecko-simple-api/) — Simple price and token price lookups without the overhead of full coin data responses.
 
 ### Published properties
 
@@ -128,14 +136,38 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Coingecko Agentic Access](https://apis.io/agentic-access/coingecko/coingecko-agentic-access/)
+- [CoinGecko Agentic Access](https://apis.io/agentic-access/coingecko/coingecko-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (52)
 
 The data models the API reads and writes.
 
+- [ApiUsage](https://apis.io/schemas/coingecko/coingecko-api-usage/)
+- [AssetPlatform](https://apis.io/schemas/coingecko/coingecko-asset-platform/)
+- [Categories](https://apis.io/schemas/coingecko/coingecko-categories/)
+- [CategoriesPools](https://apis.io/schemas/coingecko/coingecko-categories-pools/)
+- [Category](https://apis.io/schemas/coingecko/coingecko-category/)
 - [CoinGecko Coin](https://apis.io/schemas/coingecko/coingecko-coin/)
-- [CoinGecko Onchain Liquidity Pool](https://apis.io/schemas/coingecko/coingecko-pool/)
+- [CoinData](https://apis.io/schemas/coingecko/coingecko-coin-data/)
+- [CoinMarket](https://apis.io/schemas/coingecko/coingecko-coin-market/)
+- [CoinSupplyBreakdown](https://apis.io/schemas/coingecko/coingecko-coin-supply-breakdown/)
+- [CoinsContractAddress](https://apis.io/schemas/coingecko/coingecko-coins-contract-address/)
+- [CompanyHolding](https://apis.io/schemas/coingecko/coingecko-company-holding/)
+- [DerivativeExchange](https://apis.io/schemas/coingecko/coingecko-derivative-exchange/)
+- [DerivativeTicker](https://apis.io/schemas/coingecko/coingecko-derivative-ticker/)
+- [DEX](https://apis.io/schemas/coingecko/coingecko-dex/)
+- [EntitiesList](https://apis.io/schemas/coingecko/coingecko-entities-list/)
+- [Exchange](https://apis.io/schemas/coingecko/coingecko-exchange/)
+- [ExchangeData](https://apis.io/schemas/coingecko/coingecko-exchange-data/)
+- [ExchangeRate](https://apis.io/schemas/coingecko/coingecko-exchange-rate/)
+- [ExchangeVolumeChart](https://apis.io/schemas/coingecko/coingecko-exchange-volume-chart/)
+- [GlobalData](https://apis.io/schemas/coingecko/coingecko-global-data/)
+- [GlobalDeFiData](https://apis.io/schemas/coingecko/coingecko-global-de-fi-data/)
+- [GlobalMarketCapChart](https://apis.io/schemas/coingecko/coingecko-global-market-cap-chart/)
+- [Insights](https://apis.io/schemas/coingecko/coingecko-insights/)
+- [MarketChart](https://apis.io/schemas/coingecko/coingecko-market-chart/)
+- [MultiNetworkTokenData](https://apis.io/schemas/coingecko/coingecko-multi-network-token-data/)
+- …and 27 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -174,6 +206,37 @@ Postman and Open Collection request collections.
 - [CoinGecko Crypto Market Data Asset Platforms Trending Pools API](https://apis.io/collections/coingecko/open-coingecko-trending-pools-api/)
 - …and 22 more published on APIs.io
 
+#### Overlays (31)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [CoinGecko Asset Platforms Api Phrasing Overlay](https://apis.io/overlays/coingecko/coingecko-asset-platforms-api-phrasing-overlay/)
+- [CoinGecko Categories Api Certification Overlay](https://apis.io/overlays/coingecko/coingecko-categories-api-certification-overlay/)
+- [CoinGecko Categories Api Phrasing Overlay](https://apis.io/overlays/coingecko/coingecko-categories-api-phrasing-overlay/)
+- [CoinGecko Coins Api Certification Overlay](https://apis.io/overlays/coingecko/coingecko-coins-api-certification-overlay/)
+- [CoinGecko Coins Api Phrasing Overlay](https://apis.io/overlays/coingecko/coingecko-coins-api-phrasing-overlay/)
+- [CoinGecko Companies Api Phrasing Overlay](https://apis.io/overlays/coingecko/coingecko-companies-api-phrasing-overlay/)
+- [CoinGecko Contract Api Phrasing Overlay](https://apis.io/overlays/coingecko/coingecko-contract-api-phrasing-overlay/)
+- [CoinGecko Derivatives Api Phrasing Overlay](https://apis.io/overlays/coingecko/coingecko-derivatives-api-phrasing-overlay/)
+- [CoinGecko Dexes Api Phrasing Overlay](https://apis.io/overlays/coingecko/coingecko-dexes-api-phrasing-overlay/)
+- [CoinGecko Entities Api Phrasing Overlay](https://apis.io/overlays/coingecko/coingecko-entities-api-phrasing-overlay/)
+- [CoinGecko Exchange Rates Api Phrasing Overlay](https://apis.io/overlays/coingecko/coingecko-exchange-rates-api-phrasing-overlay/)
+- [CoinGecko Exchanges Api Phrasing Overlay](https://apis.io/overlays/coingecko/coingecko-exchanges-api-phrasing-overlay/)
+- [CoinGecko Global Api Phrasing Overlay](https://apis.io/overlays/coingecko/coingecko-global-api-phrasing-overlay/)
+- [CoinGecko Insights Api Phrasing Overlay](https://apis.io/overlays/coingecko/coingecko-insights-api-phrasing-overlay/)
+- [CoinGecko Key Api Phrasing Overlay](https://apis.io/overlays/coingecko/coingecko-key-api-phrasing-overlay/)
+- [CoinGecko Networks Api Phrasing Overlay](https://apis.io/overlays/coingecko/coingecko-networks-api-phrasing-overlay/)
+- [CoinGecko News Api Phrasing Overlay](https://apis.io/overlays/coingecko/coingecko-news-api-phrasing-overlay/)
+- [CoinGecko Nfts Api Phrasing Overlay](https://apis.io/overlays/coingecko/coingecko-nfts-api-phrasing-overlay/)
+- [CoinGecko Ohlcv Api Phrasing Overlay](https://apis.io/overlays/coingecko/coingecko-ohlcv-api-phrasing-overlay/)
+- [CoinGecko On Chain Api Phrasing Overlay](https://apis.io/overlays/coingecko/coingecko-on-chain-api-phrasing-overlay/)
+- [CoinGecko Ping Api Phrasing Overlay](https://apis.io/overlays/coingecko/coingecko-ping-api-phrasing-overlay/)
+- [CoinGecko Pools Api Phrasing Overlay](https://apis.io/overlays/coingecko/coingecko-pools-api-phrasing-overlay/)
+- [CoinGecko Public Treasury Api Phrasing Overlay](https://apis.io/overlays/coingecko/coingecko-public-treasury-api-phrasing-overlay/)
+- [CoinGecko Rwas Api Phrasing Overlay](https://apis.io/overlays/coingecko/coingecko-rwas-api-phrasing-overlay/)
+- [CoinGecko Search Api Phrasing Overlay](https://apis.io/overlays/coingecko/coingecko-search-api-phrasing-overlay/)
+- …and 6 more published on APIs.io
+
 #### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
@@ -186,26 +249,27 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Coingecko Authentication](https://apis.io/security/coingecko/coingecko-authentication/)
-- [Coingecko Domain Security](https://apis.io/security/coingecko/coingecko-domain-security/)
+- [CoinGecko Authentication](https://apis.io/security/coingecko/coingecko-authentication/)
+- [CoinGecko Domain Security](https://apis.io/security/coingecko/coingecko-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Coingecko Plans Pricing](https://apis.io/plans/coingecko/coingecko-plans-pricing/)
+- [CoinGecko Plans Pricing](https://apis.io/plans/coingecko/coingecko-plans-pricing/)
+- [CoinGecko Price Estimates](https://apis.io/plans/coingecko/coingecko-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Coingecko Rate Limits](https://apis.io/rate-limits/coingecko/coingecko-rate-limits/)
+- [CoinGecko Rate Limits](https://apis.io/rate-limits/coingecko/coingecko-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Coingecko Finops](https://apis.io/finops/coingecko/coingecko-finops/)
+- [CoinGecko Finops](https://apis.io/finops/coingecko/coingecko-finops/)
 
 ## Where to find this API
 
@@ -215,6 +279,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://docs.coingecko.com)
 - [Pricing](https://www.coingecko.com/en/api/pricing)
 - [Support](https://support.coingecko.com)
+- [Changelog](https://docs.coingecko.com/changelog)
 - [Blog](https://blog.coingecko.com)
 - [Terms of service](https://www.coingecko.com/en/terms)
 - [Privacy policy](https://www.coingecko.com/en/privacy)
@@ -223,18 +288,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 45.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 52.4** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 80.0 |
-| Contract quality | 59.2 |
+| Contract quality | 63.5 |
 | Contract governance | 13.6 |
-| Operational transparency | 26.3 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 36.9 |
-| Access clarity | 46.1 |
+| Access clarity | 78.7 |
 
-**Agent readiness 36.2** — agent-ready
+**Agent readiness 47.4** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -245,22 +310,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | na |
 | Delegated Identity | — |
 | Protected Resource Metadata | verified |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
-| Pagination Ratio | — |
+| Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | full |
+| Onboarding Descriptor | — |
+| Dns Aid Index | yes |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 28.7** — Securities & Market Data
+**Regulatory alignment 23.1** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/coingecko/](https://apis.io/providers/coingecko/).
 
