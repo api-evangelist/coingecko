@@ -100,7 +100,7 @@ Everything profiled for CoinGecko is published on APIs.io rather than in this re
 - [CoinGecko Exchanges API](https://apis.io/apis/coingecko/coingecko-exchanges-api/) — Exchange data including volumes, tickers, and status updates.
 - [CoinGecko Global API](https://apis.io/apis/coingecko/coingecko-global-api/) — Global cryptocurrency and DeFi market data.
 - [CoinGecko NFTs API](https://apis.io/apis/coingecko/coingecko-nfts-api/) — NFT collection data including floor prices and market information.
-- [CoinGecko On Chain API](https://apis.io/apis/coingecko/coingecko-on-chain-api/) — The On Chain API from CoinGecko, for on chain.
+- [CoinGecko On Chain API](https://apis.io/apis/coingecko/coingecko-on-chain-api/) — The On Chain API from CoinGecko — 38 operation(s) for on chain.
 - [CoinGecko Ping API](https://apis.io/apis/coingecko/coingecko-ping-api/) — Check API server status
 - [CoinGecko Search API](https://apis.io/apis/coingecko/coingecko-search-api/) — Search for coins, exchanges, and categories.
 - [CoinGecko Simple API](https://apis.io/apis/coingecko/coingecko-simple-api/) — Simple price and token price lookups without the overhead of full coin data responses.
@@ -109,11 +109,12 @@ Everything profiled for CoinGecko is published on APIs.io rather than in this re
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
 - [CoinGecko WebSocket API](https://apis.io/asyncapis/coingecko/coingecko-asyncapi/)
+- [Coingecko Webhooks](https://apis.io/asyncapis/coingecko/coingecko-webhooks/)
 
 #### Event channels (4)
 
